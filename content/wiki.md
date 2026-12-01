@@ -20,6 +20,7 @@ If you’re new to 1Hive or want to get involved, start here:
 - [[Improvement proposals]]: use a working-draft process and template for changes that need a durable plan.
 - [[Curating community contributions]]: evaluate useful work and understand funding references.
 - [[Navigating core community infrastructure]]: find governance deployments and the sources to check before using them.
+- [[security|Security and vulnerability reporting]]: find the reporting policy and the status of the former bug bounty.
 
 ## Current work and future directions
 
