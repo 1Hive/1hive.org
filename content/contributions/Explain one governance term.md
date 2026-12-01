@@ -16,7 +16,7 @@ Supporting exercise. For strategically connected work, use [[First contribution 
 
 ## Scope and sources
 
-Choose **one term on one page**. A good starting point is “covenant” in the infrastructure map. Read that paragraph and the [Celeste documentation](https://1hive.gitbook.io/celeste) to explain the general design. You only need to check the covenant linked by the [documented Gardens v1 deployment](https://gardens.1hive.org/#/xdai/garden/0x8ccbeab14b5ac4a431fffc39f4bec4089020a155) if your proposed wording makes a claim about its current rules. A sourced general definition is useful without that claim.
+Choose **one term on one page**. A good starting point is “covenant” in the infrastructure map. Read that paragraph and the [archived Celeste explanation of covenants](https://github.com/1Hive/wiki-celeste/blob/main/pages/master.md#covenants) to explain the general design. You only need to check the covenant linked by the [documented Gardens v1 deployment](https://gardens.1hive.org/#/xdai/garden/0x8ccbeab14b5ac4a431fffc39f4bec4089020a155) if your proposed wording makes a claim about its current rules. A sourced general definition is useful without that claim.
 
 Prepare a one- or two-sentence explanation and an original-source link at the point of use. Keep technical detail in the linked source rather than adding a full glossary or duplicating it across pages.
 

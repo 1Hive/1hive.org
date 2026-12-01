@@ -16,7 +16,7 @@ A useful contribution leaves the next person more capable: a reliable read, a re
 
 This repository provides [agent instructions](https://1hive.org/AGENTS.md), a [skills library](https://1hive.org/skills/README.md), and [[Improvement proposals|proposal records and a working-draft process]]. Those are documents and tooling, not an autonomous contributor network or rewards service. Check the [latest website issues and pull requests](https://github.com/1Hive/1hive.org) before extending them.
 
-[[Navigating core community infrastructure]] identifies documented governance and funding systems. The [Gardens v2 repository](https://github.com/1Hive/gardens-v2), [historical conviction-voting code](https://github.com/1Hive/conviction-voting-app), and [Celeste documentation](https://1hive.gitbook.io/celeste) are distinct starting points. A repository or interface alone does not verify a deployment's current state.
+[[Navigating core community infrastructure]] identifies documented governance and funding systems. The [Gardens v2 repository](https://github.com/1Hive/gardens-v2), [historical conviction-voting code](https://github.com/1Hive/conviction-voting-app), and [Celeste documentation archive](https://github.com/1Hive/wiki-celeste) are distinct starting points. A repository or interface alone does not verify a deployment's current state.
 
 For Honey CLI work, first locate an authorized source checkout and inspect what the commands actually do. Separate implemented reads, unsigned previews, signing, and stubs. Do not assume a command is available or safe because its name appears in documentation.
 

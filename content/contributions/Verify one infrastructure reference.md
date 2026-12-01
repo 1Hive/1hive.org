@@ -16,7 +16,7 @@ Supporting exercise. For strategically connected work, use [[First contribution 
 
 ## Scope and sources
 
-Choose **one entry**, such as the [Celeste documentation](https://1hive.gitbook.io/celeste) or [documented Celeste deployment](https://celeste.1hive.org/#/dashboard), from the infrastructure map. Read the destination and compare its visible identity and purpose with the wiki description. Record redirects, source dates, access restrictions, and the exact URL checked.
+Choose **one entry**, such as the [Celeste documentation archive](https://github.com/1Hive/wiki-celeste) or [documented Celeste deployment](https://celeste.1hive.org/#/dashboard), from the infrastructure map. Read the destination and compare its visible identity and purpose with the wiki description. Record redirects, source dates, access restrictions, and the exact URL checked.
 
 Return a short evidence note: wiki claim, source observed, checked time in UTC, supported conclusion, remaining uncertainty, and a proposed correction only if needed. A page loading successfully establishes reachability, not working transactions, adequate funds, or an active reward program.
 

@@ -48,7 +48,7 @@ Use a pool only after checking that its current purpose and terms fit the propos
 ## Dispute resolution
 
 - [Celeste deployment](https://celeste.1hive.org/#/dashboard)
-- [Celeste documentation](https://1hive.gitbook.io/celeste)
+- [Celeste documentation archive](https://github.com/1Hive/wiki-celeste)
 
 Celeste is the dispute-resolution system documented for 1Hive governance.
 
